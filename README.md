@@ -1,2 +1,3 @@
-# advanced-game-engine-v2lb
-Automated issue comment bot repository
+# Advanced Game Engine V2Lb
+
+Automated issue comment bot repository.
